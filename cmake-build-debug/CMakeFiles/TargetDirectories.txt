@@ -1,0 +1,3 @@
+/Users/jhonsebastianramirezcastri/Desktop/triqui poo/cmake-build-debug/CMakeFiles/triqui_poo.dir
+/Users/jhonsebastianramirezcastri/Desktop/triqui poo/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/jhonsebastianramirezcastri/Desktop/triqui poo/cmake-build-debug/CMakeFiles/rebuild_cache.dir
